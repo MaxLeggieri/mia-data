@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "checkedAt": "2026-11-19T17:21:22+01:00",
+  "checkedAt": "2026-11-29T17:01:33+01:00",
   "lines": {
     "6/": {
       "result": "ok",
       "decidedAt": "2026-11-19T17:21:22+01:00",
       "last": {
-        "result": "ok",
-        "checks": 37,
+        "result": "unknown",
+        "checks": 0,
         "mismatches": 0,
         "examples": []
       }
@@ -16,18 +16,18 @@
       "result": "ok",
       "decidedAt": "2026-11-19T17:21:22+01:00",
       "last": {
-        "result": "ok",
-        "checks": 23,
+        "result": "unknown",
+        "checks": 0,
         "mismatches": 0,
         "examples": []
       }
     },
     "PE-PN": {
       "result": "ok",
-      "decidedAt": "2026-11-19T17:21:22+01:00",
+      "decidedAt": "2026-11-29T17:01:33+01:00",
       "last": {
         "result": "ok",
-        "checks": 6,
+        "checks": 11,
         "mismatches": 0,
         "examples": []
       }
