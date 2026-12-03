@@ -1,35 +1,37 @@
 {
   "format": 1,
-  "checkedAt": "2026-11-29T17:01:33+01:00",
+  "checkedAt": "2026-12-03T09:44:04+01:00",
   "lines": {
     "6/": {
       "result": "ok",
-      "decidedAt": "2026-11-19T17:21:22+01:00",
+      "decidedAt": "2026-12-03T09:44:04+01:00",
       "last": {
-        "result": "unknown",
-        "checks": 0,
+        "result": "ok",
+        "checks": 35,
         "mismatches": 0,
         "examples": []
       }
     },
     "R": {
       "result": "ok",
-      "decidedAt": "2026-11-19T17:21:22+01:00",
+      "decidedAt": "2026-12-03T09:44:04+01:00",
       "last": {
-        "result": "unknown",
-        "checks": 0,
+        "result": "ok",
+        "checks": 24,
         "mismatches": 0,
         "examples": []
       }
     },
     "PE-PN": {
-      "result": "ok",
-      "decidedAt": "2026-11-29T17:01:33+01:00",
+      "result": "ko",
+      "decidedAt": "2026-12-03T09:44:04+01:00",
       "last": {
-        "result": "ok",
-        "checks": 11,
-        "mismatches": 0,
-        "examples": []
+        "result": "ko",
+        "checks": 7,
+        "mismatches": 1,
+        "examples": [
+          "bus 8144: corsa 710001083 assente dallo snapshot"
+        ]
       }
     },
     "BIS": {
