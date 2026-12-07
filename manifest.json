@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-06T11:49:34+01:00",
-  "validFrom": "2026-12-06",
+  "generatedAt": "2026-12-07T12:50:31+01:00",
+  "validFrom": "2026-12-07",
   "days": 7,
   "url": "timetable.json.gz",
-  "bytes": 149610,
-  "sha256": "2cd41f832059898f789b681d7a2d7d5387dc3cbfc24369d82ac99ce90c059fac",
+  "bytes": 149564,
+  "sha256": "96001d064ac173350062848d14c83e3b535b5ae4872a857eef44e84d7436f28d",
   "walk": {
     "format": 1,
     "generatedAt": "2026-12-06T10:49:53Z",
