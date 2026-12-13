@@ -1,17 +1,17 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-12T18:05:13+01:00",
-  "validFrom": "2026-12-12",
+  "generatedAt": "2026-12-13T17:28:32+01:00",
+  "validFrom": "2026-12-13",
   "days": 7,
   "url": "timetable.json.gz",
-  "bytes": 147160,
-  "sha256": "001cf2da83f9685046e76649641cad22e8e01be20a84c2e7a8d2b6e7848a6748",
+  "bytes": 147176,
+  "sha256": "dde85fefd8eba4f9a45e4724e33f7cb92e26999a84bb479e089c244968b8f7e0",
   "walk": {
     "format": 1,
-    "generatedAt": "2026-12-06T10:49:53Z",
+    "generatedAt": "2026-12-13T16:28:48Z",
     "url": "walk.bin.gz",
     "bytes": 849972,
-    "sha256": "efaf45c775d422e32bcd3ed2c46795e58c737a2b563782b2a08c3d9075b372c9",
+    "sha256": "8806063e97c555f9345190ab0022570581b5efcc786fb787fa0dd81dc8f1f4fa",
     "attribution": "© OpenStreetMap contributors, ODbL"
   }
 }
